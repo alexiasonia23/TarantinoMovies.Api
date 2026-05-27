@@ -1,0 +1,6 @@
+@TarantinoMovies.Api_HostAddress = http://localhost:5298
+
+GET {{TarantinoMovies.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
